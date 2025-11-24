@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    background-color: aliceblue;
+}
+
+.sidebar {
+    width: 210px;
+    height: 100vh;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    padding: 0 16px;
+    border-right: 2px solid #e0e0e0;
+
+    /* align-items: center; */
+    /* padding: 10px 0; */
+}
+
+.sidebar .titulo {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    /* padding-bottom: 30px; */
+    /* padding-left: 15px; */
+
+    /* justify-content: center; */
+    font-size: 1.5rem;
+    font-weight: bold;
+    /* color: #333333; */
+    /* border-bottom: 1px solid #e0e0e0; */
+}
+
+.separador {
+    width: 90%;
+    height: 1px;
+    background-color: #e0e0e0;
+    margin: 0 auto;
+}
+
+.separador-topo {
+    margin-bottom: 20px;
+}
+.sidebar .menu {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    /* align-items: center; */
+    flex-direction: column;
+    gap: 10px;
+    /* align-items: center; */
+    /* padding-top: 20px; */
+}
+
+.sidebar .menu .menu-item .icon, .sidebar .btn .icon {
+    width: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sidebar .menu .menu-item svg, .btn svg{
+    width: 24px;
+    height: 24px;
+    margin-right: 15px;
+
+    /* stroke: #555555; */
+    /* transition: stroke 0.3s; */
+}
+
+.sidebar .menu .menu-item, .btn {
+    /* padding: 15px 10px; */
+    /* margin-bottom: 10px; */
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 8px;
+
+    /* transition: background-color 0.3s, color 0.3s; */
+}
+
+.sidebar .btn {
+    margin-bottom: 20px;
+}
+
+.sidebar .menu .menu-item .label {
+    width: 100%;
+}
+
+.sidebar .menu .menu-item:hover, .btn:hover {
+    background-color: #f0f0f0;
+}
+
+/* ---------------------------- */
+
+.main {
+    /* width: calc(100% - 210px); */
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.header {
+    width: 100%;
+    height: 70px;
+    background-color: #ffffff;
+    border-bottom: 2px solid #e0e0e0;
+
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.header .left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header .left .icon {
+    width: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header .left .icon svg {
+    width: 24px;
+    height: 24px;
+
+
+}
+
+.header .titulo h1 {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333333;
+}
+
