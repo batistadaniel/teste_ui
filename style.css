@@ -68,7 +68,7 @@ body {
     align-items: center;
     justify-content: center;
 }
-.sidebar .menu .menu-item svg, .btn svg{
+.sidebar .menu .menu-item svg, .sidebar .btn svg{
     width: 24px;
     height: 24px;
     margin-right: 15px;
@@ -77,7 +77,7 @@ body {
     /* transition: stroke 0.3s; */
 }
 
-.sidebar .menu .menu-item, .btn {
+.sidebar .menu .menu-item, .sidebar .btn {
     /* padding: 15px 10px; */
     /* margin-bottom: 10px; */
     display: flex;
@@ -97,7 +97,7 @@ body {
     width: 100%;
 }
 
-.sidebar .menu .menu-item:hover, .btn:hover {
+.sidebar .menu .menu-item:hover, .sidebar .btn:hover {
     background-color: #f0f0f0;
 }
 
@@ -150,3 +150,45 @@ body {
     color: #333333;
 }
 
+/* ---------------------------------------------------- */
+
+/* .main-content {
+    height: calc(100vh - 70px);
+    background-color: aqua;
+} */
+
+.content {
+    background-color: #ffffff;
+    width: 100%;
+    height: calc(100vh - 70px);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.content .topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+}
+
+.content .topo .btn-fechar {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+.content .topo .btn-fechar svg {
+    width: 40px;
+    height: 40px;
+}
+
+.content .separador {
+    width: 100%;
+    height: 1px;
+    margin: 12px 0;
+    /* margin: 0 auto; */
+    background-color: #e0e0e0;
+    /* margin: 0 auto; */
+}
